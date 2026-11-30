@@ -1,0 +1,17 @@
+[project]
+name = "pawtrace-inference"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "ultralytics",
+    "open-clip-torch",
+    "faiss-cpu",
+    "pillow",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+namespaces = true

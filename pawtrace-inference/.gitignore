@@ -1,0 +1,10 @@
+.venv/
+.bootstrap/
+.conda-cache/
+.cache/
+__pycache__/
+*.pt
+experiments/smoke_contact.png
+experiments/smoke_index.json
+*.egg-info/
+build/
